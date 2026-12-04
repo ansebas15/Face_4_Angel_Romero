@@ -1,0 +1,41 @@
+2026-11-21 18:12:23,048 - INFO - Sistema Software FJ iniciado.
+2026-11-21 18:12:23,049 - INFO - Cliente 1 registrado correctamente.
+2026-11-21 18:12:23,049 - INFO - Cliente 2 registrado correctamente.
+2026-11-21 18:12:23,049 - ERROR - 3. Registrar cliente con correo inválido | Error: El correo electrónico no es válido.
+2026-11-21 18:12:23,049 - INFO - Servicio 101 registrado correctamente.
+2026-11-21 18:12:23,049 - INFO - Servicio 102 registrado correctamente.
+2026-11-21 18:12:23,050 - INFO - Servicio 103 registrado correctamente.
+2026-11-21 18:12:23,050 - INFO - Reserva 1001 creada correctamente.
+2026-11-21 18:12:23,050 - INFO - Reserva 1001 confirmada por un valor de $216000.00.
+2026-11-21 18:12:23,050 - INFO - Reserva 1001 procesada correctamente.
+2026-11-21 18:12:23,050 - ERROR - No fue posible crear la reserva 1002.
+Traceback (most recent call last):
+  File "/workspaces/codespaces-blank/software_fj.py", line 647, in crear_reserva
+    cliente = self.buscar_cliente(id_cliente)
+  File "/workspaces/codespaces-blank/software_fj.py", line 616, in buscar_cliente
+    raise ClienteNoEncontradoError(
+        f"No existe un cliente con ID {identificador}."
+    )
+ClienteNoEncontradoError: No existe un cliente con ID 999.
+2026-11-21 18:12:23,051 - ERROR - 10. Crear reserva con cliente inexistente | Error: Los datos suministrados para la reserva son inválidos.
+2026-11-21 18:12:23,052 - ERROR - No fue posible crear la reserva 1003.
+Traceback (most recent call last):
+  File "/workspaces/codespaces-blank/software_fj.py", line 650, in crear_reserva
+    reserva = Reserva(
+        identificador,
+    ...<3 lines>...
+        descuento
+    )
+  File "/workspaces/codespaces-blank/software_fj.py", line 472, in __init__
+    servicio.validar_parametros(duracion)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/workspaces/codespaces-blank/software_fj.py", line 280, in validar_parametros
+    raise ValidacionError(
+        "Una sala no puede reservarse por más de 12 horas."
+    )
+ValidacionError: Una sala no puede reservarse por más de 12 horas.
+2026-11-21 18:12:23,052 - ERROR - 11. Crear reserva con duración inválida | Error: Los datos suministrados para la reserva son inválidos.
+2026-11-21 18:12:23,053 - INFO - Servicio 103 cambió disponibilidad a False.
+2026-11-21 18:12:23,053 - INFO - Reserva 1004 creada correctamente.
+2026-11-21 18:12:23,053 - ERROR - 13. Intentar usar servicio no disponible | Error: El servicio seleccionado no está disponible.
+2026-11-21 18:12:23,053 - ERROR - 14. Intentar cancelar reserva procesada | Error: La reserva no puede cancelarse en su estado actual.
